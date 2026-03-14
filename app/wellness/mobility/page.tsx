@@ -39,10 +39,12 @@ export default function MobilityPage() {
             <li>• A more restorative workday before or after your session</li>
           </ul>
         </div>
-
-        <button className="bg-white text-black px-5 py-3 rounded-lg font-medium">
-          Continue to Booking
-        </button>
+      <a
+  href="/wellness/mobility/book"
+  className="inline-block bg-white text-black px-5 py-3 rounded-lg font-medium"
+>
+  Continue to Booking
+</a>
       </div>
     </main>
   );
